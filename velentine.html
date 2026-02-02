@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine 💖</title>
+<style>
+    body {
+        background-color: #f6c1d1; /* soft pink */
+        font-family: 'Arial', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .card {
+        background-color: #ffe4ec;
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        max-width: 350px;
+    }
+
+    h1 {
+        color: #b03060;
+    }
+
+    p {
+        color: #6b2c3e;
+        font-size: 18px;
+    }
+
+    button {
+        background-color: #d97b9f;
+        border: none;
+        padding: 12px 20px;
+        margin: 10px;
+        border-radius: 25px;
+        font-size: 16px;
+        color: white;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #c7688e;
+    }
+
+    #message {
+        margin-top: 20px;
+        font-size: 18px;
+        color: #8b2f4a;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Will you be my Valentine? 💘</h1>
+    <p>You make my world better 🥺💞</p>
+
+    <button onclick="yesAnswer()">Yes 💖</button>
+    <button onclick="noAnswer()">No 💔</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+    function yesAnswer() {
+        document.getElementById("message").innerHTML =
+        "I know u will 😭💖<br>I’m here always, don’t worry 🫶✨";
+    }
+
+    function noAnswer() {
+        document
